@@ -1,0 +1,24 @@
+{
+  "name": "temporal-worker-fanout",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Temporal activity distribution across replicated TypeScript workers",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@temporalio/activity": "1.21.1",
+    "@temporalio/client": "1.21.1",
+    "@temporalio/worker": "1.21.1",
+    "@temporalio/workflow": "1.21.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.21",
+    "typescript": "5.8.3"
+  },
+  "engines": {
+    "node": ">=20.3.0"
+  }
+}
